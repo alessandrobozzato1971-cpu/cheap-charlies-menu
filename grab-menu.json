@@ -1,0 +1,825 @@
+{
+  "source": "GrabFood Cambodia",
+  "retrievedAt": "2026-12-26T09:07:03.400Z",
+  "restaurant": {
+    "id": "10-C6VWG2DGGT21ET",
+    "name": "CHEAP CHARLIE'S",
+    "url": "https://food.grab.com/kh/en/restaurant/cheap-charlie-s-delivery/10-C6VWG2DGGT21ET",
+    "rating": 4.9,
+    "voteCount": 3884,
+    "address": "464 street,120109 Toul Tom Poung 1, Phnom Penh, Cambodia, Chomkarmon",
+    "openingHours": {
+      "open": true,
+      "displayedHours": "08:00-22:00",
+      "sun": "8:00am-10:00pm",
+      "mon": "Closed",
+      "tue": "8:00am-10:00pm",
+      "wed": "8:00am-10:00pm",
+      "thu": "8:00am-10:00pm",
+      "fri": "8:00am-10:00pm",
+      "sat": "8:00am-10:00pm",
+      "tempClosed": false
+    },
+    "currency": "KHR",
+    "photoHref": "https://huawei-food-cms.grab.com/compressed_webp/merchants/10-C6VWG2DGGT21ET/hero/03bda66db30a499385e0c0e6e6c870ac_1753409665372268594.webp"
+  },
+  "categories": [
+    {
+      "name": "Today's Offer",
+      "items": [
+        {
+          "name": "Dub-Cheez + Coca",
+          "description": "",
+          "priceKhr": 32000,
+          "discountedPriceKhr": 16000,
+          "available": true,
+          "image": "assets/menu/KHITE20261211063322043516.webp"
+        },
+        {
+          "name": "Trip-Cheez + Coca",
+          "description": "",
+          "priceKhr": 32000,
+          "discountedPriceKhr": 16000,
+          "available": true,
+          "image": "assets/menu/KHITE20261211063322038260.webp"
+        },
+        {
+          "name": "Dub-Baycon + Coca",
+          "description": "",
+          "priceKhr": 32000,
+          "discountedPriceKhr": 16000,
+          "available": true,
+          "image": "assets/menu/KHITE20261211063322022673.webp"
+        },
+        {
+          "name": "Cheez-Bomm + Coca",
+          "description": "",
+          "priceKhr": 32000,
+          "discountedPriceKhr": 16000,
+          "available": true,
+          "image": "assets/menu/KHITE20261211063322011480.webp"
+        },
+        {
+          "name": "Kong",
+          "description": "Double Beef Patties, Double Melted Cheddar Cheese, Sweet Caramelized Onions, Two Strips Of Crispy Bacon, And Our Signature Pink Sauce. Served With A Side Of Crispy French Fries And A Cold Coca-Cola.",
+          "priceKhr": 61000,
+          "discountedPriceKhr": 30500,
+          "available": true,
+          "image": "assets/menu/KHITE2026102406201165621.webp"
+        },
+        {
+          "name": "Totoro",
+          "description": "Double Beef Patty, Double Cheddar, Caramelized Onions, Fried Egg, Double Bacon, And Pink Sauce. Served With French Fries And Coca-Cola Included.",
+          "priceKhr": 68000,
+          "discountedPriceKhr": 34000,
+          "available": true,
+          "image": "assets/menu/KHITE2026102406190601647.webp"
+        },
+        {
+          "name": "Majin",
+          "description": "Double Beef Patties, Double Melted Cheddar Cheese, Sweet Caramelized Onions, And Our Signature Pink Sauce. Served With A Side Of Crispy French Fries And A Cold Coca-Cola.",
+          "priceKhr": 58000,
+          "discountedPriceKhr": 29000,
+          "available": true,
+          "image": "assets/menu/KHITE2026102406163495423.webp"
+        },
+        {
+          "name": "Godzilla",
+          "description": "Double Beef Patties, Double Melted Cheddar Cheese, Sweet Caramelized Onions, Spicy Sliced Jalapeños, And Our Signature Pink Sauce, Iceberg Lettuce. Served With A Side Of Crispy French Fries And A Cold Coca-Cola.",
+          "priceKhr": 57000,
+          "discountedPriceKhr": 28500,
+          "available": true,
+          "image": "assets/menu/KHITE2026102406153015907.webp"
+        },
+        {
+          "name": "Snorlax",
+          "description": "Double Beef Patties, Double Melted Cheddar Cheese, Sweet Caramelized Onions, A Slice Of Grilled Pineapple, And Our Signature Pink Sauce, Iceberg Lettuce. Served With A Side Of Crispy French Fries And A Cold Coca-Cola.",
+          "priceKhr": 66000,
+          "discountedPriceKhr": 33000,
+          "available": true,
+          "image": "assets/menu/KHITE2026102406141686471.webp"
+        },
+        {
+          "name": "Mac & Cheese",
+          "description": "Mac & Cheese In A Velvety Cheddar And Rich Parmesan Cream.",
+          "priceKhr": 19800,
+          "discountedPriceKhr": 15840,
+          "available": true,
+          "image": "assets/menu/KHITE2026012012592644234.webp"
+        },
+        {
+          "name": "Bolo Mac & Cheese",
+          "description": "Macaroni In Our Signature Cheddar And Parmesan Cream, Loaded With A Hearty Heart Of Bolognese Meat Sauce.",
+          "priceKhr": 28000,
+          "discountedPriceKhr": 22400,
+          "available": true,
+          "image": "assets/menu/KHITE2026012013025341440.webp"
+        },
+        {
+          "name": "Truffle Fusion",
+          "description": "Pasta Folded Into A Double Cheese And Black Truffle Cream With Selected Mushrooms. A Creamy Dish With A Bold Character.",
+          "priceKhr": 28800,
+          "discountedPriceKhr": 23040,
+          "available": true,
+          "image": "assets/menu/KHITE2026012013420136827.webp"
+        }
+      ]
+    },
+    {
+      "name": "For You",
+      "items": [
+        {
+          "name": "💥Dub-Cheez",
+          "description": "(No Veggies) 100% Beef Double Beef Patty With Cheddar And Pink Sauce",
+          "priceKhr": 19200,
+          "discountedPriceKhr": 19200,
+          "available": true,
+          "image": "assets/menu/KHITE2025012203075313966.webp"
+        },
+        {
+          "name": "Trip-Cheez + Coca",
+          "description": "",
+          "priceKhr": 32000,
+          "discountedPriceKhr": 16000,
+          "available": true,
+          "image": "assets/menu/KHITE20261211063322038260.webp"
+        },
+        {
+          "name": "💥Dub-Baycon",
+          "description": "(No Veggies) 100% Double Beef Patty, Smoked Bacon With Cheddar And Pink Sauce",
+          "priceKhr": 23600,
+          "discountedPriceKhr": 23600,
+          "available": true,
+          "image": "assets/menu/KHITE2025012203090043561.webp"
+        },
+        {
+          "name": "Dub-Baycon + Coca",
+          "description": "",
+          "priceKhr": 32000,
+          "discountedPriceKhr": 16000,
+          "available": true,
+          "image": "assets/menu/KHITE20261211063322022673.webp"
+        },
+        {
+          "name": "💥Trip-Cheez",
+          "description": "(No Veggies) 100% 3 Beef Patty, Cheddar And Pink Sauce",
+          "priceKhr": 23200,
+          "discountedPriceKhr": 23200,
+          "available": true,
+          "image": "assets/menu/KHITE2025053116573169776.webp"
+        },
+        {
+          "name": "💥Parrot",
+          "description": "No Veggies, 2 Cheese Burger 2 French Fries, 2 Soft Drink.",
+          "priceKhr": 41000,
+          "discountedPriceKhr": 41000,
+          "available": true,
+          "image": "assets/menu/KHITE2025050506045226316.webp"
+        },
+        {
+          "name": "💥Smart",
+          "description": "1 Double Cheese Burger, 1 French Fries, 1 Soft Drink.",
+          "priceKhr": 29000,
+          "discountedPriceKhr": 29000,
+          "available": true,
+          "image": "assets/menu/KHITE2025050506023145194.webp"
+        },
+        {
+          "name": "💥Cheez Birger",
+          "description": "(No Veggies) 100% Beef Patty, Cheddar And Pink Sauce",
+          "priceKhr": 15200,
+          "discountedPriceKhr": 15200,
+          "available": true,
+          "image": "assets/menu/KHITE2025012203055046828.webp"
+        }
+      ]
+    },
+    {
+      "name": "50% Off💚",
+      "items": [
+        {
+          "name": "Dub-Cheez + Coca",
+          "description": "",
+          "priceKhr": 32000,
+          "discountedPriceKhr": 16000,
+          "available": true,
+          "image": "assets/menu/KHITE20261211063322043516.webp"
+        },
+        {
+          "name": "Trip-Cheez + Coca",
+          "description": "",
+          "priceKhr": 32000,
+          "discountedPriceKhr": 16000,
+          "available": true,
+          "image": "assets/menu/KHITE20261211063322038260.webp"
+        },
+        {
+          "name": "Dub-Baycon + Coca",
+          "description": "",
+          "priceKhr": 32000,
+          "discountedPriceKhr": 16000,
+          "available": true,
+          "image": "assets/menu/KHITE20261211063322022673.webp"
+        },
+        {
+          "name": "Cheez-Bomm + Coca",
+          "description": "",
+          "priceKhr": 32000,
+          "discountedPriceKhr": 16000,
+          "available": true,
+          "image": "assets/menu/KHITE20261211063322011480.webp"
+        }
+      ]
+    },
+    {
+      "name": "⚡Time To Rise - 50% Off⚡",
+      "items": [
+        {
+          "name": "Kong",
+          "description": "Double Beef Patties, Double Melted Cheddar Cheese, Sweet Caramelized Onions, Two Strips Of Crispy Bacon, And Our Signature Pink Sauce. Served With A Side Of Crispy French Fries And A Cold Coca-Cola.",
+          "priceKhr": 61000,
+          "discountedPriceKhr": 30500,
+          "available": true,
+          "image": "assets/menu/KHITE2026102406201165621.webp"
+        },
+        {
+          "name": "Totoro",
+          "description": "Double Beef Patty, Double Cheddar, Caramelized Onions, Fried Egg, Double Bacon, And Pink Sauce. Served With French Fries And Coca-Cola Included.",
+          "priceKhr": 68000,
+          "discountedPriceKhr": 34000,
+          "available": true,
+          "image": "assets/menu/KHITE2026102406190601647.webp"
+        },
+        {
+          "name": "Majin",
+          "description": "Double Beef Patties, Double Melted Cheddar Cheese, Sweet Caramelized Onions, And Our Signature Pink Sauce. Served With A Side Of Crispy French Fries And A Cold Coca-Cola.",
+          "priceKhr": 58000,
+          "discountedPriceKhr": 29000,
+          "available": true,
+          "image": "assets/menu/KHITE2026102406163495423.webp"
+        },
+        {
+          "name": "Godzilla",
+          "description": "Double Beef Patties, Double Melted Cheddar Cheese, Sweet Caramelized Onions, Spicy Sliced Jalapeños, And Our Signature Pink Sauce, Iceberg Lettuce. Served With A Side Of Crispy French Fries And A Cold Coca-Cola.",
+          "priceKhr": 57000,
+          "discountedPriceKhr": 28500,
+          "available": true,
+          "image": "assets/menu/KHITE2026102406153015907.webp"
+        },
+        {
+          "name": "Snorlax",
+          "description": "Double Beef Patties, Double Melted Cheddar Cheese, Sweet Caramelized Onions, A Slice Of Grilled Pineapple, And Our Signature Pink Sauce, Iceberg Lettuce. Served With A Side Of Crispy French Fries And A Cold Coca-Cola.",
+          "priceKhr": 66000,
+          "discountedPriceKhr": 33000,
+          "available": true,
+          "image": "assets/menu/KHITE2026102406141686471.webp"
+        }
+      ]
+    },
+    {
+      "name": "🍔Sliders",
+      "items": [
+        {
+          "name": "Mini-Cheez",
+          "description": "The Mini Burger That Hits All The Right Notes. A Core Of Melted Cheddar And Creamy Pink Sauce, Topped With The Bold, Crunchy Bite Of Pickles. The Perfect Balance Of Smoothness And Zing",
+          "priceKhr": 7200,
+          "discountedPriceKhr": 7200,
+          "available": true,
+          "image": "assets/menu/KHITE2026020611042901390.webp"
+        },
+        {
+          "name": "Mini-Boom",
+          "description": "The Timeless Classic In A Mini Format. Melted Cheddar And Our Signature Pink Sauce, Topped With Crisp Lettuce And Fresh Tomato Slices. Simple, Vibrant, And Incredibly Tasty.",
+          "priceKhr": 7900,
+          "discountedPriceKhr": 7900,
+          "available": true,
+          "image": "assets/menu/KHITE2026020611080068602.webp"
+        },
+        {
+          "name": "Mini-Baycon",
+          "description": "A Street Food King In A Mini Size. Premium Beef Patty, Melted Cheddar, And The Essential Crunch Of Smoky Bacon With Our Special Pink Sauce. A Bold, Toasted Flavor Hit That Never Misses The Mark.",
+          "priceKhr": 10400,
+          "discountedPriceKhr": 10400,
+          "available": true,
+          "image": "assets/menu/KHITE2026020611215854596.webp"
+        },
+        {
+          "name": "Mini-Okla",
+          "description": "Small Size. 50G Beef Patty, Cheddar, Pink Sauce And The Caramelized Onion. No Distractions, Just Pure Burger Bliss.",
+          "priceKhr": 8000,
+          "discountedPriceKhr": 8000,
+          "available": true,
+          "image": "assets/menu/KHITE2026020611101797949.webp"
+        },
+        {
+          "name": "Slider Box",
+          "description": "A Sensory Journey In Four Acts. An Assorted Tasting Of Our Signature Mini-Burgers, Served With Golden Fries And A Selection Of Gourmet Pairing Sauces. The Perfect Blend Of Variety, Quality, And Crunch.",
+          "priceKhr": 46600,
+          "discountedPriceKhr": 46600,
+          "available": true,
+          "image": "assets/menu/KHITE2026020610550345222.webp"
+        }
+      ]
+    },
+    {
+      "name": "🍔The Original🍔",
+      "items": [
+        {
+          "name": "💥Cheez Birger",
+          "description": "(No Veggies) 100% Beef Patty, Cheddar And Pink Sauce",
+          "priceKhr": 15200,
+          "discountedPriceKhr": 15200,
+          "available": true,
+          "image": "assets/menu/KHITE2025012203055046828.webp"
+        },
+        {
+          "name": "💥Dub-Cheez",
+          "description": "(No Veggies) 100% Beef Double Beef Patty With Cheddar And Pink Sauce",
+          "priceKhr": 19200,
+          "discountedPriceKhr": 19200,
+          "available": true,
+          "image": "assets/menu/KHITE2025012203075313966.webp"
+        },
+        {
+          "name": "💥Trip-Cheez",
+          "description": "(No Veggies) 100% 3 Beef Patty, Cheddar And Pink Sauce",
+          "priceKhr": 23200,
+          "discountedPriceKhr": 23200,
+          "available": true,
+          "image": "assets/menu/KHITE2025053116573169776.webp"
+        },
+        {
+          "name": "💥Dub-Baycon",
+          "description": "(No Veggies) 100% Double Beef Patty, Smoked Bacon With Cheddar And Pink Sauce",
+          "priceKhr": 23600,
+          "discountedPriceKhr": 23600,
+          "available": true,
+          "image": "assets/menu/KHITE2025012203090043561.webp"
+        },
+        {
+          "name": "💥Breakfast Club",
+          "description": "100G Beef Patty, Egg, Bacon, Cheddar, Pink Sauce",
+          "priceKhr": 24000,
+          "discountedPriceKhr": 24000,
+          "available": true,
+          "image": "assets/menu/KHITE2026101411445682189.webp"
+        },
+        {
+          "name": "💥Okla",
+          "description": "100G Beef Patty, Cheddar Cheese, Caramelized Onion And Pink Sauce",
+          "priceKhr": 18400,
+          "discountedPriceKhr": 18400,
+          "available": true,
+          "image": "assets/menu/KHITE2026062816025876366.webp"
+        },
+        {
+          "name": "💥Bayconado",
+          "description": "100G Beef Patty, Bacon, Veggies, Cheddar And Pink Sauce",
+          "priceKhr": 24000,
+          "discountedPriceKhr": 24000,
+          "available": true,
+          "image": "assets/menu/KHITE2026101411564604278.webp"
+        },
+        {
+          "name": "💥Cheez-Bomm",
+          "description": "100% Beef Patty, Veggies, Cheddar And Pink Sauce",
+          "priceKhr": 24000,
+          "discountedPriceKhr": 24000,
+          "available": true,
+          "image": "assets/menu/KHITE2025053116350286868.webp"
+        },
+        {
+          "name": "🌶️Snoopy John",
+          "description": "A Juicy Beef Patty Topped With Melted Cheddar Cheese, Iceberg Salad, Fiery Jalapeños, Pink Sauce And Chili Sauce.",
+          "priceKhr": 24000,
+          "discountedPriceKhr": 24000,
+          "available": true,
+          "image": "assets/menu/KHITE2025071117000520310.webp"
+        },
+        {
+          "name": "🌶️Tropical Smoke",
+          "description": "100% Beef Patty , Grilled Pineapple, Bacon, Grilled Onion, Cheddar, Pink Sauce And Chili Sauce. A Surprising And Delicious Mix.",
+          "priceKhr": 28000,
+          "discountedPriceKhr": 28000,
+          "available": true,
+          "image": "assets/menu/KHITE2025071117022280886.webp"
+        }
+      ]
+    },
+    {
+      "name": "⚠️Gourmet",
+      "items": [
+        {
+          "name": "⚠️Ms Parmigiana",
+          "description": "⚠️Important: Featuring An Acquired Taste For Eggplant, This Extraordinary Fusion Pairs A Juicy Australian Beef Burger With The Rich, Comforting Flavors Of Classic Italian Parmigiana.",
+          "priceKhr": 49000,
+          "discountedPriceKhr": 49000,
+          "available": true,
+          "image": "assets/menu/KHITE2026082912394041641.webp"
+        },
+        {
+          "name": "⚠️Pesto-Gen",
+          "description": "⚠️ Important: Please Review The Ingredients Before Ordering, As The Combination Of Aromatic Genovese Pesto, Sun-Dried Tomatoes, And Mozzarella Creates A Highly Specific And Intensely Savory Mediterranean Flavor That Is Very Different From Standards.",
+          "priceKhr": 40000,
+          "discountedPriceKhr": 40000,
+          "available": true,
+          "image": "assets/menu/KHITE2026072205554528244.webp"
+        },
+        {
+          "name": "⚠️Truffaldino",
+          "description": "⚠️ Important: Note Before Ordering That This Burger Features A Premium Truffle Cream Mixed With Mayo Homemade, With Egg And Mozzarella, Delivering A Potent, Earthy Aroma And Highly Intense Flavor Profile Recommended Only For Those Who Appreciate Bold Gourmet Tastes.",
+          "priceKhr": 40000,
+          "discountedPriceKhr": 40000,
+          "available": true,
+          "image": "assets/menu/KHITE2026072205573396768.webp"
+        }
+      ]
+    },
+    {
+      "name": "😃The Core Level",
+      "items": [
+        {
+          "name": "Popeye",
+          "description": "Premium 100G Australian Beef Patty Topped With Melted Cheddar, Crisp Iceberg, Beef Tomato, Red Onion, And Tangy Pickles. Finished With Our Signature Pink Sauce 🎀 In A Toasted Artisanal Bun. A Classic Gourmet Experience In Every Bite. 🏆 Perfectly Balanced. ⚡️ Order The Original Taste Today!",
+          "priceKhr": 31900,
+          "discountedPriceKhr": 31900,
+          "available": true,
+          "image": "assets/menu/KHITE2026021910584306787.webp"
+        },
+        {
+          "name": "Brutus",
+          "description": "The One That Started It All! A 100G Premium 100% Australian Beef Patty Meets Its Soulmate: Melted Cheddar, Topped With The 'Holy Trinity' Of Pickles, Mustard, And Ketchup 🎀. Timeless, Classic, And Perfectly Balanced. Is One Enough? 🏆 Taste The Original 100% Beef Legend. ⚡️ Get The Authentic Bite!",
+          "priceKhr": 34500,
+          "discountedPriceKhr": 34500,
+          "available": true,
+          "image": "assets/menu/KHITE2026021910455816091.webp"
+        }
+      ]
+    },
+    {
+      "name": "Deal",
+      "items": [
+        {
+          "name": "💥Hazard",
+          "description": "1 Okla, 1 French Fries, 1 Soft Drink.",
+          "priceKhr": 27600,
+          "discountedPriceKhr": 27600,
+          "available": true,
+          "image": "assets/menu/KHITE2026062816131887017.webp"
+        },
+        {
+          "name": "💥Mandy",
+          "description": "1 Cheese Bomb, 1 French Fries, 1 Soft Drink.",
+          "priceKhr": 29000,
+          "discountedPriceKhr": 29000,
+          "available": true,
+          "image": "assets/menu/KHITE2025050506012321945.webp"
+        },
+        {
+          "name": "💥Smart",
+          "description": "1 Double Cheese Burger, 1 French Fries, 1 Soft Drink.",
+          "priceKhr": 29000,
+          "discountedPriceKhr": 29000,
+          "available": true,
+          "image": "assets/menu/KHITE2025050506023145194.webp"
+        },
+        {
+          "name": "💥Parrot",
+          "description": "No Veggies, 2 Cheese Burger 2 French Fries, 2 Soft Drink.",
+          "priceKhr": 41000,
+          "discountedPriceKhr": 41000,
+          "available": true,
+          "image": "assets/menu/KHITE2025050506045226316.webp"
+        }
+      ]
+    },
+    {
+      "name": "Combo Wrap‼️",
+      "items": [
+        {
+          "name": "Crick‼️",
+          "description": "No Chicken, No Beef! 100G Feta Cheese With Jalapenos, Vegetables And Pink Sauce. Coca-Cola And French Fries Is Include.",
+          "priceKhr": 33800,
+          "discountedPriceKhr": 33800,
+          "available": true,
+          "image": "assets/menu/KHITE2026062810261933188.webp"
+        },
+        {
+          "name": "Crock‼️",
+          "description": "Pulled Chicken With Fresh Vegetable And Pink Sauce. One Coca-Cola And Small French Fries Include.",
+          "priceKhr": 29000,
+          "discountedPriceKhr": 29000,
+          "available": true,
+          "image": "assets/menu/KHITE2026062810214709314.webp"
+        },
+        {
+          "name": "Crack‼️",
+          "description": "100G Chopped Beef Patty With Fresh Vegetables And Pink Sauce. Coca-Cola And Small French Fries Include.",
+          "priceKhr": 33800,
+          "discountedPriceKhr": 33800,
+          "available": true,
+          "image": "assets/menu/KHITE2026062810231128045.webp"
+        }
+      ]
+    },
+    {
+      "name": "Wraps",
+      "items": [
+        {
+          "name": "💥Clacker",
+          "description": "Chicken, Iceberg Salad, Tomato, Red Onion.",
+          "priceKhr": 16000,
+          "discountedPriceKhr": 16000,
+          "available": true,
+          "image": "assets/menu/KHITE2025012203102468268.webp"
+        },
+        {
+          "name": "💥Maestro",
+          "description": "Beef Patty, Iceberg Salad, Tomato, Red Onion.",
+          "priceKhr": 22000,
+          "discountedPriceKhr": 22000,
+          "available": true,
+          "image": "assets/menu/KHITE2025012203111303028.webp"
+        },
+        {
+          "name": "💥Greeker",
+          "description": "No Chicken, No Beef! A Vibrant Fusion Of Mediterranean Freshness And Mexican Heat. A Lightly Toasted Tortilla Packed With Crisp Seasonal Vegetables, Tangy Crumbled Feta Cheese, And Zesty Jalapeños. The Perfect Balance Of Cool, Salty, And Spicy In Every Bite.",
+          "priceKhr": 22000,
+          "discountedPriceKhr": 22000,
+          "available": true,
+          "image": "assets/menu/KHITE2026010811232567941.webp"
+        }
+      ]
+    },
+    {
+      "name": "Fried Bites",
+      "items": [
+        {
+          "name": "Drumstick (Sous-Vide & Fried)",
+          "description": "2 Drumstick Slow-Cooked For 4 Hours Until So Tender They Fall Off The Bone, Then Quickly Fried To Achieve A Golden-Brown Skin And Served With A Sweet Chili Sauce.",
+          "priceKhr": 19600,
+          "discountedPriceKhr": 19600,
+          "available": true,
+          "image": "assets/menu/KHITE2026120604553140154.webp"
+        },
+        {
+          "name": "Chicken Wing",
+          "description": "6 Pcs Chicken Wing Without Any Flour Or Breading",
+          "priceKhr": 21800,
+          "discountedPriceKhr": 21800,
+          "available": true,
+          "image": "assets/menu/KHITE2025012203155876905.webp"
+        },
+        {
+          "name": "Nachos",
+          "description": "Authentic Crunchy Corn Totopos Layered With Rich Melted Cheese And A Kick Of Zesty Jalapeño Slices. Simple And Timeless.",
+          "priceKhr": 23800,
+          "discountedPriceKhr": 23800,
+          "available": true,
+          "image": "assets/menu/KHITE2025121915585677356.webp"
+        },
+        {
+          "name": "French Fries",
+          "description": "French Fries, 1 Ketchup",
+          "priceKhr": 10000,
+          "discountedPriceKhr": 10000,
+          "available": true,
+          "image": "assets/menu/KHITE2025012203142520306.webp"
+        },
+        {
+          "name": "Onion Ring",
+          "description": "6 Pcs Onion Ring Hand Craft",
+          "priceKhr": 14000,
+          "discountedPriceKhr": 14000,
+          "available": true,
+          "image": "assets/menu/KHITE2025012203165983414.webp"
+        },
+        {
+          "name": "Chicken Nuggets",
+          "description": "6Pcs Chicken Nuggets",
+          "priceKhr": 18000,
+          "discountedPriceKhr": 18000,
+          "available": true,
+          "image": "assets/menu/KHITE2025012203151111935.webp"
+        }
+      ]
+    },
+    {
+      "name": "Mac & Load ! 😈",
+      "items": [
+        {
+          "name": "Mac & Cheese",
+          "description": "Mac & Cheese In A Velvety Cheddar And Rich Parmesan Cream.",
+          "priceKhr": 19800,
+          "discountedPriceKhr": 15840,
+          "available": true,
+          "image": "assets/menu/KHITE2026012012592644234.webp"
+        },
+        {
+          "name": "Bolo Mac & Cheese",
+          "description": "Macaroni In Our Signature Cheddar And Parmesan Cream, Loaded With A Hearty Heart Of Bolognese Meat Sauce.",
+          "priceKhr": 28000,
+          "discountedPriceKhr": 22400,
+          "available": true,
+          "image": "assets/menu/KHITE2026012013025341440.webp"
+        },
+        {
+          "name": "Truffle Fusion",
+          "description": "Pasta Folded Into A Double Cheese And Black Truffle Cream With Selected Mushrooms. A Creamy Dish With A Bold Character.",
+          "priceKhr": 28800,
+          "discountedPriceKhr": 23040,
+          "available": true,
+          "image": "assets/menu/KHITE2026012013420136827.webp"
+        }
+      ]
+    },
+    {
+      "name": "Pasta",
+      "items": [
+        {
+          "name": "Lasagna",
+          "description": "Baked Beef Mince Lasagna, Layered Bolognese, Bechamel Sauce & Melted Mozzarella.",
+          "priceKhr": 28000,
+          "discountedPriceKhr": 28000,
+          "available": true,
+          "image": "assets/menu/KHITE2026020611525532774.webp"
+        },
+        {
+          "name": "Tomato Spaghetti",
+          "description": "Italian Tomato Sauce, Home Made",
+          "priceKhr": 20000,
+          "discountedPriceKhr": 20000,
+          "available": true,
+          "image": "assets/menu/KHITE2026050414405748947.webp"
+        },
+        {
+          "name": "Penne Spicy Tomato",
+          "description": "Spicy Tomato Sauce With Garlic And Parsley",
+          "priceKhr": 24000,
+          "discountedPriceKhr": 24000,
+          "available": true,
+          "image": "assets/menu/KHITE2026050414260030546.webp"
+        },
+        {
+          "name": "Spaghetti Alla Carbonara",
+          "description": "(International) Carbonara Recipe With Yolk Egg, Bacon, Cream And Parmesan",
+          "priceKhr": 28000,
+          "discountedPriceKhr": 28000,
+          "available": true,
+          "image": "assets/menu/KHITE2026050414432368453.webp"
+        },
+        {
+          "name": "Spaghetti Alla Bolognese",
+          "description": "Italian Beef Bolognese Sauce (100% Beef)",
+          "priceKhr": 28000,
+          "discountedPriceKhr": 28000,
+          "available": true,
+          "image": "assets/menu/KHITE2026050414384868211.webp"
+        },
+        {
+          "name": "Penne With Pesto Sauce",
+          "description": "Italian Basil Sauce, Pesto Alla Genovese (Home Made)",
+          "priceKhr": 28000,
+          "discountedPriceKhr": 28000,
+          "available": true,
+          "image": "assets/menu/KHITE2026050414275032810.webp"
+        },
+        {
+          "name": "Penne 4 Cheese",
+          "description": "4 Cheese Selection, Gorgonzola, Cheddar, Taleggio, Parmesan And Cream",
+          "priceKhr": 28000,
+          "discountedPriceKhr": 28000,
+          "available": true,
+          "image": "assets/menu/KHITE2026050414292817176.webp"
+        }
+      ]
+    },
+    {
+      "name": "Extra Sauce",
+      "items": [
+        {
+          "name": "Ketchup 30G",
+          "description": "A handy 30g portion of tangy-sweet ketchup, perfect for adding a flavorful dip.",
+          "priceKhr": 2600,
+          "discountedPriceKhr": 2600,
+          "available": true,
+          "image": "assets/menu/KHITE2026121913152201797.webp"
+        },
+        {
+          "name": "Mustard",
+          "description": "30G",
+          "priceKhr": 2600,
+          "discountedPriceKhr": 2600,
+          "available": true,
+          "image": "assets/menu/KHITE2026102104535997256.webp"
+        },
+        {
+          "name": "Mayo",
+          "description": "Home Made Mayonnaise 30G",
+          "priceKhr": 2600,
+          "discountedPriceKhr": 2600,
+          "available": true,
+          "image": "assets/menu/KHITE2026102104532243640.webp"
+        },
+        {
+          "name": "Truffle Mayo",
+          "description": "30G",
+          "priceKhr": 5600,
+          "discountedPriceKhr": 5600,
+          "available": true,
+          "image": "assets/menu/KHITE2026102104512393622.webp"
+        },
+        {
+          "name": "Truffle Cream Sauce",
+          "description": "Truffle Cream Sauce 30G",
+          "priceKhr": 6600,
+          "discountedPriceKhr": 6600,
+          "available": true,
+          "image": "assets/menu/KHITE2026102104492551515.webp"
+        },
+        {
+          "name": "Marinara Sauce For Nachos",
+          "description": "30G",
+          "priceKhr": 3600,
+          "discountedPriceKhr": 3600,
+          "available": true,
+          "image": "assets/menu/KHITE2026102104482069120.webp"
+        },
+        {
+          "name": "Cheese Cheddar Sauce",
+          "description": "Real Cheddar Cream Sauce Home Made 45G",
+          "priceKhr": 4000,
+          "discountedPriceKhr": 4000,
+          "available": true,
+          "image": "assets/menu/KHITE2026102104473688165.webp"
+        }
+      ]
+    },
+    {
+      "name": "Sweets",
+      "items": [
+        {
+          "name": "Tiramisù Classic 125Gr.",
+          "description": "Home Made Italian Dessert Sigle Small Portion",
+          "priceKhr": 13800,
+          "discountedPriceKhr": 13800,
+          "available": true,
+          "image": "assets/menu/KHITE2025071016073252703.webp"
+        }
+      ]
+    },
+    {
+      "name": "Drinks",
+      "items": [
+        {
+          "name": "Coca Cola",
+          "description": "",
+          "priceKhr": 5800,
+          "discountedPriceKhr": 5800,
+          "available": true,
+          "image": "assets/menu/KHITE2024090319255509356.webp"
+        },
+        {
+          "name": "Fanta",
+          "description": "",
+          "priceKhr": 5800,
+          "discountedPriceKhr": 5800,
+          "available": true,
+          "image": "assets/menu/KHITE2024090319251916766.webp"
+        },
+        {
+          "name": "Sprite",
+          "description": "",
+          "priceKhr": 5800,
+          "discountedPriceKhr": 5800,
+          "available": true,
+          "image": "assets/menu/KHITE2024090319245735691.webp"
+        },
+        {
+          "name": "Diet Coke",
+          "description": "",
+          "priceKhr": 5800,
+          "discountedPriceKhr": 5800,
+          "available": true,
+          "image": "assets/menu/KHITE2024090319273329586.webp"
+        },
+        {
+          "name": "Soda",
+          "description": "",
+          "priceKhr": 5800,
+          "discountedPriceKhr": 5800,
+          "available": true,
+          "image": "assets/menu/KHITE2024090319235607320.webp"
+        },
+        {
+          "name": "Water 500ml",
+          "description": "",
+          "priceKhr": 4000,
+          "discountedPriceKhr": 4000,
+          "available": true,
+          "image": "assets/menu/KHITE2024090319225557121.webp"
+        }
+      ]
+    }
+  ]
+}
