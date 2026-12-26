@@ -137,6 +137,35 @@ function renderMenu(categories) {
   groups.forEach((group) => observer.observe(group));
 }
 
+function starsMarkup(count) {
+  return "★".repeat(count) + "☆".repeat(Math.max(0, 5 - count));
+}
+
+function renderReviews(data) {
+  const list = document.getElementById("review-list");
+  if (!list || !data || !Array.isArray(data.reviews)) return;
+  const latestFiveStar = data.reviews
+    .filter((review) => review.stars === 5)
+    .slice(0, 3);
+
+  list.innerHTML = latestFiveStar
+    .map((review) => {
+      const platform = review.platform === "grab" ? "GrabFood" : "foodpanda";
+      const href = review.url || "https://www.foodpanda.com.kh/restaurant/bime/cheap-charlies-ttp/reviews";
+      return `
+        <article class="review-card ${review.platform}">
+          <div class="review-top">
+            <strong>${review.author}</strong>
+            <span>${platform} · ${review.when}</span>
+          </div>
+          <a class="review-stars" href="${href}" target="_blank" rel="noopener noreferrer" aria-label="${review.stars} out of 5 stars on ${platform}">${starsMarkup(review.stars)}</a>
+          <p>${review.text}</p>
+        </article>
+      `;
+    })
+    .join("");
+}
+
 function setupDock() {
   const update = () => {
     document.body.classList.toggle("dock-visible", window.scrollY > 260);
@@ -149,8 +178,14 @@ async function init() {
   setOpenStatus();
   renderHours();
   setupDock();
-  const response = await fetch("grab-menu.json");
+  const [response, reviewsResponse] = await Promise.all([
+    fetch("grab-menu.json"),
+    fetch("reviews.json?v=4"),
+  ]);
   const data = await response.json();
+  if (reviewsResponse.ok) {
+    renderReviews(await reviewsResponse.json());
+  }
   const offers = data.categories.find((category) => category.name === "Today's Offer");
   const menu = data.categories.filter(
     (category) => category.name !== "Today's Offer" && !SKIP_CATEGORIES.has(category.name)

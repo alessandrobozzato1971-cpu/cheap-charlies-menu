@@ -1,0 +1,29 @@
+{
+  "retrievedAt": "2026-12-26",
+  "reviews": [
+    {
+      "platform": "foodpanda",
+      "author": "Sajid",
+      "when": "4 days ago",
+      "stars": 5,
+      "url": "https://www.foodpanda.com.kh/restaurant/bime/cheap-charlies-ttp/reviews",
+      "text": "It tasted amazing, the cheese and bacon was perfect, the meat was soft, probably the best burger restaurant in Cambodia"
+    },
+    {
+      "platform": "foodpanda",
+      "author": "Shaun",
+      "when": "6 days ago",
+      "stars": 5,
+      "url": "https://www.foodpanda.com.kh/restaurant/bime/cheap-charlies-ttp/reviews",
+      "text": "Try the lasagna"
+    },
+    {
+      "platform": "foodpanda",
+      "author": "Shaun",
+      "when": "6 days ago",
+      "stars": 5,
+      "url": "https://www.foodpanda.com.kh/restaurant/bime/cheap-charlies-ttp/reviews",
+      "text": "Super Big Burger"
+    }
+  ]
+}
